@@ -1,3 +1,15 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/command-center",
+      "destination": "/google-ads",
+      "permanent": true
+    },
+    {
+      "source": "/local-services-ads",
+      "destination": "/google-ads",
+      "permanent": true
+    }
+  ]
 }
