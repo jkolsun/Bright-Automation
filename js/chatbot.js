@@ -38,7 +38,7 @@
         // ── Pricing ───────────────────────────────────────────────────
         {
             patterns: [/pric(e|ing)|\bcost\b|how much|monthly|fee|charge|expensive|cheap|afford/i],
-            response: () => `Simple pricing:\n\n• **Setup:** ${KB.priceSetup} — we build it, you pay nothing upfront\n• **Monthly:** ${KB.priceMonthly}/mo — starts the day your site goes live\n\nNo contract. Cancel anytime. No hidden fees. Optional add-ons: SEO Premier ($45.95/mo) and the Client Command Center ($399/mo plus ad spend paid to Google).\n\nFor context, most agencies charge $1,600–3,800/mo for what we bundle into one $99.95/mo plan.\n\n👉 [Get your free preview](/contact)`
+            response: () => `Simple pricing:\n\n• **Setup:** ${KB.priceSetup} — we build it, you pay nothing upfront\n• **Monthly:** ${KB.priceMonthly}/mo — starts the day your site goes live\n\nNo contract. Cancel anytime. No hidden fees. Optional add-ons: SEO Premier ($45.95/mo) and Google Local Services Ads ($100/week, ad budget paid to Google; $0 until 30 days after your first call when your website is with us).\n\nFor context, most agencies charge $1,600–3,800/mo for what we bundle into one $99.95/mo plan.\n\n👉 [Get your free preview](/contact)`
         },
         {
             patterns: [/(vs|versus|compared|other (agencies|companies)|why (you|bright))/i],
@@ -91,13 +91,13 @@
         // ── Google Business Profile (GBP) ─────────────────────────────
         {
             patterns: [/google business|gbp|google profile|google listing|google maps|map pack|local pack/i],
-            response: () => "Every website plan **connects your site to your Google Business Profile** once it's live.\n\n**Full Google Business Profile management** is **SEO Premier** ($45.95/mo):\n\n• Setup sweep: categories, services, hours, service areas\n• Fresh photos\n• A weekly Google post\n• Every review replied to in your approved voice\n• Watching for info changes on your profile\n\n👉 [See SEO Premier](/#seo-premier)"
+            response: () => "Every website plan **connects your site to your Google Business Profile** once it's live.\n\n**Full Google Business Profile management** is **SEO Premier** ($45.95/mo):\n\n• Setup sweep: categories, services, hours, service areas\n• Fresh photos\n• A weekly Google post\n• Every review replied to in your approved voice\n• Watching for info changes on your profile\n\n👉 [See SEO Premier](/seo-premier)"
         },
 
         // ── Reviews & reputation ──────────────────────────────────────
         {
             patterns: [/review|reputation|testimonial|rating|stars|respond|reply/i],
-            response: () => "Every website shows your real Google reviews on your site.\n\n**AI review replies** come with **SEO Premier** ($45.95/mo): every Google review gets a reply in your approved voice, so prospects see an engaged, professional business.\n\nThe **Client Command Center** adds automatic review requests after every job.\n\n👉 [See SEO Premier](/#seo-premier)"
+            response: () => "Every website shows your real Google reviews on your site.\n\n**AI review replies** come with **SEO Premier** ($45.95/mo): every Google review gets a reply in your approved voice, so prospects see an engaged, professional business.\n\n👉 [See SEO Premier](/seo-premier)"
         },
 
         // ── SEO ───────────────────────────────────────────────────────
