@@ -32,11 +32,13 @@ SEO Premier ($45.95 per month add-on):
 - Google Business Profile management: profile optimization, a weekly Google post, and replies to new reviews within about a minute
 - Results shown in The Bright Center app
 
-Client Command Center ($399 per month, plus Google ad spend paid directly to Google):
-- Google Local Services Ads set up and managed, including the Google Verified badge
-- SEO Premier included
-- The Bright Center app with missed-call text-back, review requests and a customer list
-- Website + Client Command Center together: $498 per month
+Google Local Services Ads management ($100 per week, plus the ad budget the business pays directly to Google):
+- Google Local Services Ads set up and managed, including Google verification (license, insurance, background check) and the Google Verified badge where Google offers it
+- Services, service area and a daily budget sized for about three calls a week in the trade
+- Every call and message from Google shown in The Bright Center app
+- With a website from Bright Automations: $0 until 30 days after the first call from Google, and no bill if no calls come in
+- Ads only, no website: $100 per week starting the day the ads go live
+- No contract; cancel any time by text
 
 The Bright Center is the company's client app (web, iPhone App Store, and installable on Android).
 
@@ -47,7 +49,7 @@ How clients work with Bright Automations: fill out the form on the site, get a f
 - Website plan: $99.95 per month, $0 setup
 - Free custom website preview before paying anything
 - SEO Premier: $45.95 per month add-on
-- Client Command Center (Google Local Services Ads package): $399 per month plus ad spend
+- Google Local Services Ads management: $100 per week plus ad budget paid to Google ($0 until 30 days after the first call with a website)
 - No long-term contract; per the Terms of Service, cancel anytime with 30 days written notice (text or email)
 
 ## Founders
@@ -59,7 +61,8 @@ How clients work with Bright Automations: fill out the form on the site, get a f
 
 - [About Bright Automations](https://www.brightautomations.org/about): company story, founders, numbers and FAQ
 - [What's included](https://www.brightautomations.org/services): everything in the monthly plan
-- [Client Command Center](https://www.brightautomations.org/command-center): the Google Local Services Ads package, with The Bright Center app
+- [Google Local Services Ads](https://www.brightautomations.org/google-ads): ads set up and run for you, $100 a week
+- [SEO Premier](https://www.brightautomations.org/seo-premier): Google Business Profile management, $45.95 a month
 - [Client reviews](https://www.brightautomations.org/testimonials): reviews from clients
 - [Industries we serve](https://www.brightautomations.org/industries)
 - [AI-powered websites](https://www.brightautomations.org/ai-website)

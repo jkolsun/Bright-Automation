@@ -175,7 +175,7 @@ main.ccc{transform:none!important}
 .ccc-track::before{content:"";position:absolute;top:26px;left:8%;right:8%;height:2px;background:linear-gradient(90deg,#2E7D8A,#10B981);opacity:.3;z-index:0}
 .ccc-howstep{position:relative;z-index:1;text-align:center}
 .ccc-howstep .n{width:54px;height:54px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-family:var(--font-display);font-weight:700;font-size:1.2rem;color:#fff;background:linear-gradient(135deg,#2E7D8A,#4AABB8);box-shadow:0 10px 24px -10px rgba(46,125,138,.6)}
-.ccc-howstep h4{font-family:var(--font-display);font-weight:700;font-size:1.12rem;color:#0c1320;margin:1rem 0 0}
+.ccc-howstep h4,.ccc-howstep h3{font-family:var(--font-display);font-weight:700;font-size:1.12rem;color:#0c1320;margin:1rem 0 0}
 .ccc-howstep p{margin:.5rem 0 0;font-size:.92rem;line-height:1.55;color:#475569}
 @media(max-width:760px){.ccc-track{grid-template-columns:1fr 1fr;gap:2rem 1.2rem}.ccc-track::before{display:none}}
 
