@@ -307,7 +307,7 @@
                                 <span class="ba-header-title">Bright Automations</span>
                                 <span class="ba-header-status">
                                     <span class="ba-status-dot"></span>
-                                    Online · Replies instantly
+                                    Online · Ask us anything
                                 </span>
                             </div>
                         </div>
